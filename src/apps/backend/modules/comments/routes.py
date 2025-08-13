@@ -87,6 +87,5 @@ def get_comments_for_task(task_id):
 
 @comments_blueprint.route('/tasks', methods=['GET'])
 def get_all_tasks():
-    print("tasks")
     tasks = read_tasks()
     return jsonify(tasks), 200
