@@ -14,6 +14,7 @@ import {
   ResetPassword,
   Signup,
 } from 'frontend/pages';
+import TaskList from 'frontend/components/task-list/TaskList';
 
 const currentAuthMechanism = Config.getConfigValue<string>(
   'authenticationMechanism',
@@ -37,6 +38,7 @@ export const publicRoutes = [
     ),
   },
   { path: routes.ABOUT, element: <About /> },
+  { path: routes.TASKS, element: <TaskList /> },
   { path: '*', element: <Navigate to={routes.LOGIN} /> },
 ];
 
